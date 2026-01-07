@@ -1,0 +1,279 @@
+.header {
+  background-image: url(./img/group-1-1.png);
+  background-size: cover;
+  background-position: 50% 50%;
+  width: 100%;
+  min-width: 1920px;
+  min-height: 620px;
+  position: relative;
+}
+
+.header .image {
+  position: absolute;
+  top: 100px;
+  left: 997px;
+  width: 774px;
+  height: 520px;
+}
+
+.header .title-order-card {
+  display: flex;
+  flex-direction: column;
+  width: 856px;
+  align-items: flex-start;
+  gap: 32px;
+  position: absolute;
+  top: 132px;
+  left: 220px;
+}
+
+.header .title {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 15px;
+  position: relative;
+  flex: 0 0 auto;
+  border-radius: 16px;
+}
+
+.header .text-wrapper {
+  position: relative;
+  width: fit-content;
+  margin-top: -1.00px;
+  text-shadow: 0px 27px 82px #ffad0047;
+  font-family: var(--headline-1-bold-font-family);
+  font-weight: var(--headline-1-bold-font-weight);
+  color: var(--themewhite);
+  font-size: var(--headline-1-bold-font-size);
+  letter-spacing: var(--headline-1-bold-letter-spacing);
+  line-height: var(--headline-1-bold-line-height);
+  white-space: nowrap;
+  font-style: var(--headline-1-bold-font-style);
+  box-shadow: var(--object-shadow-2);
+}
+
+.header .div {
+  position: relative;
+  width: fit-content;
+  font-family: var(--headline-6-font-family);
+  font-weight: var(--headline-6-font-weight);
+  color: #4f4f4f;
+  font-size: var(--headline-6-font-size);
+  letter-spacing: var(--headline-6-letter-spacing);
+  line-height: var(--headline-6-line-height);
+  white-space: nowrap;
+  font-style: var(--headline-6-font-style);
+}
+
+.header .order-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: var(--object-shadow-1);
+}
+
+.header .top {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 24px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+  background-color: var(--themewhite);
+}
+
+.header .tab {
+  background-color: #f172281a;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 24px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.header .icon {
+  margin-top: -1.00px;
+  color: var(--themewarning);
+  font-size: 18px;
+  line-height: 18px;
+  position: relative;
+  width: fit-content;
+  font-family: "Font Awesome 5 Free-Solid", Helvetica;
+  font-weight: 400;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.header .text {
+  position: relative;
+  width: fit-content;
+  margin-top: -1.00px;
+  font-family: var(--button-bold-font-family);
+  font-weight: var(--button-bold-font-weight);
+  color: var(--themewarning);
+  font-size: var(--button-bold-font-size);
+  letter-spacing: var(--button-bold-letter-spacing);
+  line-height: var(--button-bold-line-height);
+  white-space: nowrap;
+  font-style: var(--button-bold-font-style);
+}
+
+.header .tab-2 {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 24px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.header .icon-2 {
+  margin-top: -1.00px;
+  color: var(--themegray-600);
+  font-size: 18px;
+  line-height: 18px;
+  position: relative;
+  width: fit-content;
+  font-family: "Font Awesome 5 Free-Solid", Helvetica;
+  font-weight: 400;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.header .text-2 {
+  position: relative;
+  width: fit-content;
+  margin-top: -1.00px;
+  font-family: var(--button-bold-font-family);
+  font-weight: var(--button-bold-font-weight);
+  color: var(--themegray-600);
+  font-size: var(--button-bold-font-size);
+  letter-spacing: var(--button-bold-letter-spacing);
+  line-height: var(--button-bold-line-height);
+  white-space: nowrap;
+  font-style: var(--button-bold-font-style);
+}
+
+.header .HR {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 1.44px;
+}
+
+.header .bottom {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 24px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+  background-color: var(--themewhite);
+}
+
+.header .text-field-button {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.header .text-field {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 7px 0px 8px 16px;
+  position: relative;
+  flex: 1;
+  flex-grow: 1;
+  background-color: var(--themegray-100);
+  border-radius: 8px;
+}
+
+.header .icon-3 {
+  margin-top: -1.00px;
+  color: #ff7373;
+  font-size: 24px;
+  line-height: 33.6px;
+  position: relative;
+  width: fit-content;
+  font-family: "Font Awesome 5 Free-Solid", Helvetica;
+  font-weight: 400;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.header .text-3 {
+  position: relative;
+  width: fit-content;
+  font-family: var(--body-1-font-family);
+  font-weight: var(--body-1-font-weight);
+  color: var(--themegray-500);
+  font-size: var(--body-1-font-size);
+  letter-spacing: var(--body-1-letter-spacing);
+  line-height: var(--body-1-line-height);
+  white-space: nowrap;
+  font-style: var(--body-1-font-style);
+}
+
+.header .button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 21px 48px;
+  position: relative;
+  flex: 0 0 auto;
+  border-radius: 8px;
+  background: linear-gradient(
+    5deg,
+    rgba(255, 122, 122, 1) 0%,
+    rgba(246, 89, 0, 1) 100%
+  );
+}
+
+.header .icon-4 {
+  color: var(--themewhite);
+  font-size: 14px;
+  text-align: center;
+  line-height: 14px;
+  position: relative;
+  width: fit-content;
+  font-family: "Font Awesome 5 Free-Solid", Helvetica;
+  font-weight: 400;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.header .text-4 {
+  position: relative;
+  width: fit-content;
+  margin-top: -1.00px;
+  font-family: var(--button-bold-font-family);
+  font-weight: var(--button-bold-font-weight);
+  color: var(--themewhite);
+  font-size: var(--button-bold-font-size);
+  text-align: center;
+  letter-spacing: var(--button-bold-letter-spacing);
+  line-height: var(--button-bold-line-height);
+  white-space: nowrap;
+  font-style: var(--button-bold-font-style);
+}
